@@ -1,0 +1,10 @@
+---
+- name: Apply Security Baselines
+  hosts: target
+  become: yes
+
+  roles:
+    - firewall_defense #new role
+    - sshd_config
+
+

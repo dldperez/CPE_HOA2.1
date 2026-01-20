@@ -1,0 +1,11 @@
+---
+# tasks file for roles/sshd_config
+- name: Disable root login for SSH
+  lineinfile:
+    path: /etc/ssh/sshd_config
+    line: 'PermitRootLogin no'
+  become: true
+
+
+
+

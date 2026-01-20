@@ -1,0 +1,7 @@
+---
+# defaults file for roles/firewall_defense
+panic_mode: true
+
+
+
+
